@@ -451,7 +451,7 @@ header {
   right: 15%;
 }
 #hmp {
-  background-image: url(/20261216_191905.png);
+  background-image: url("./20261216_191905.png)";
   background-position: center;
   background-size: cover;
   background-repeat: no-repeat;
@@ -615,7 +615,7 @@ header {
   width: 35%;
 
   border-radius: 10px;
-  background: url(/Dark\ Currency\ Converter\ Interface.png);
+  background: url("./Dark\ Currency\ Converter\ Interface.png");
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
@@ -698,7 +698,7 @@ header {
   height: 100%;
   width: 35%;
   border-radius: 10px;
-  background: url(/Sleek\ Dark\ Glass\ Calculator\ UI.png);
+  background: url("./Sleek\ Dark\ Glass\ Calculator\ UI.png");
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
